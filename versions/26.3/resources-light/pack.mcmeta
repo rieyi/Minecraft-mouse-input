@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ],
+    "description": "Mouse Input Light Resources | Hide the outline around the camera | Java 26.3"
+  }
+}

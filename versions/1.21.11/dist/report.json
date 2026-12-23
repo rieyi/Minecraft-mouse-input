@@ -1,0 +1,38 @@
+{
+  "core": {
+    "file": "MouseInput-Core-1.21.11.zip",
+    "files": 36,
+    "bytes": 9388,
+    "sha256": "c3f4b186aabb6243ec3f4ac458b8d38f57dc91f1d2c7c871b4441d6dad97e043"
+  },
+  "adapter_resin": {
+    "file": "MouseInput-Adapter-Resin-1.21.11.zip",
+    "files": 39,
+    "bytes": 13274,
+    "sha256": "814b7144a27877b8af622197b7d244ab52199fc3aded13f1f0e24c0f3f220639"
+  },
+  "adapter_light": {
+    "file": "MouseInput-Adapter-Light-1.21.11.zip",
+    "files": 39,
+    "bytes": 13329,
+    "sha256": "44eb51a6587c257ddfa68836da42b089049292a707f9484d4857bd6309a6af73"
+  },
+  "resources_resin": {
+    "file": "MouseInput-Resources-Resin-1.21.11.zip",
+    "files": 5,
+    "bytes": 2244,
+    "sha256": "e2eb02e9368c1d04ad3199ed0fce976236363078ed621dbad4d59521499b312d"
+  },
+  "resources_light": {
+    "file": "MouseInput-Resources-Light-1.21.11.zip",
+    "files": 3,
+    "bytes": 2567,
+    "sha256": "e2428bc20ff4a1b956a2645762344892a1d808e1da33cbee2c80b00fa4b12c14"
+  },
+  "example": {
+    "file": "MouseInput-Example-1.21.11.zip",
+    "files": 16,
+    "bytes": 4917,
+    "sha256": "dadce7293821707b105b7aa906587e46a8f5ae6d1859eeae891826aeb98e7b9a"
+  }
+}

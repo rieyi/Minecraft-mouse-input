@@ -1,0 +1,27 @@
+[
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:tool": {
+        "rules": [],
+        "default_mining_speed": 0.0,
+        "damage_per_block": 0
+      },
+      "minecraft:consumable": {
+        "animation": "none",
+        "consume_seconds": 86400,
+        "sound": "minecraft:intentionally_empty",
+        "has_consume_particles": false
+      },
+      "!minecraft:charged_projectiles": {},
+      "!minecraft:can_place_on": {},
+      "!minecraft:damage": {},
+      "!minecraft:max_damage": {}
+    }
+  },
+  {
+    "function": "minecraft:reference",
+    "name": "mouseinput_light:release"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "min_format": [
+      94,
+      1
+    ],
+    "max_format": 94,
+    "description": "Mouse Input Resin | Detect clicks with a resin clump | Java 1.21.11"
+  }
+}

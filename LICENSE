@@ -1,0 +1,54 @@
+Mouse Input Noncommercial License 1.0
+
+Copyright (c) 2026 rieyi
+https://github.com/rieyi/mouse-input
+
+1. Scope
+
+This license covers the original data packs, resource packs, source code,
+scripts, examples and documentation that rieyi has the right to license in
+this project. Third-party works and trademarks remain subject to their own
+terms.
+
+2. Permission
+
+Subject to the conditions below, rieyi grants you a worldwide, royalty-free,
+nonexclusive license to use, study, copy, modify, integrate and redistribute
+all or part of Mouse Input for noncommercial purposes. You may include it in
+your own maps, data packs, resource packs and servers.
+
+3. Noncommercial use only
+
+You may not use the original or a modified version for commercial advantage
+or monetary compensation without separate permission from the rights holder.
+This includes selling copies, charging for downloads, using it in paid
+commissions or incorporating it into commercially operated maps, packs or
+servers.
+
+4. Credit and explanation
+
+Keep the copyright notice and source attribution when you use Mouse Input.
+When you incorporate any part of it into a project, credit Mouse Input by
+rieyi, include the repository URL above and briefly explain what you use it
+for. If you made changes, briefly describe those changes too.
+
+Put the credit in your project description, documentation, credits or another
+easy-to-find location. When you share a project or run a server for others,
+make the credit available to its users. Include this license and the original
+copyright notices with every copy you redistribute, including modified copies.
+
+Example credit
+
+This map uses Mouse Input by rieyi to charge a spell while the player holds
+left click. We changed the example particle effects.
+https://github.com/rieyi/mouse-input
+
+5. Other terms
+
+This license applies only to Mouse Input and its derivatives. It does not
+require you to publish your independent work or limit any rights you already
+have under applicable law. All rights not expressly granted are reserved.
+
+Mouse Input is provided as is. To the extent permitted by applicable law,
+the author disclaims warranties and liability for loss or damage arising
+from its use.

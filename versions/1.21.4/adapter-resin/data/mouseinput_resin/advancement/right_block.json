@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "#mouseinput:input_items",
+              "predicates": {
+                "minecraft:custom_data": {
+                  "mi": "mouseinput"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "mouseinput_resin:input/block_use"
+  }
+}

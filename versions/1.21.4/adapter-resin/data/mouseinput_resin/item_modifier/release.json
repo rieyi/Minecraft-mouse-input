@@ -1,0 +1,30 @@
+[
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:can_break": {
+        "predicates": [
+          {
+            "blocks": "#mouseinput_resin:holdable"
+          }
+        ],
+        "show_in_tooltip": false
+      }
+    }
+  },
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": {
+      "mi": "mouseinput",
+      "mi_mode": "idle",
+      "mi_pulse": 0
+    }
+  },
+  {
+    "function": "minecraft:set_enchantments",
+    "enchantments": {
+      "mouseinput_resin:left_press": 1,
+      "mouseinput_resin:left_hold": 0
+    }
+  }
+]

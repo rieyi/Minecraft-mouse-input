@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "!minecraft:can_break": {},
+        "minecraft:piercing_weapon": {
+          "deals_knockback": false,
+          "dismounts": false,
+          "hit_sound": "minecraft:intentionally_empty",
+          "sound": "minecraft:intentionally_empty"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "mi": "mouseinput",
+        "mi_mode": "idle",
+        "mi_pulse": 0
+      }
+    },
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "mouseinput_resin:left_press": 1,
+        "mouseinput_resin:left_hold": 0
+      }
+    }
+  ]
+}

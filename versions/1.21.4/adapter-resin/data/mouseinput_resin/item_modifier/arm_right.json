@@ -1,0 +1,22 @@
+[
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:consumable": {
+        "animation": "none",
+        "consume_seconds": 86400,
+        "sound": "minecraft:intentionally_empty",
+        "has_consume_particles": false
+      }
+    }
+  },
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": {
+      "mi": "mouseinput",
+      "mi_mode": "right",
+      "mi_pulse": 0
+    }
+  }
+]

@@ -1,0 +1,14 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.env
+*.log
+*.jar
+*.class
+saves/
+world/
+logs/
+screenshots/

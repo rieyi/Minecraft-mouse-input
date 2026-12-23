@@ -1,0 +1,26 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:light",
+          "functions": [
+            {
+              "function": "minecraft:reference",
+              "name": "mouseinput_light:arm"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "minecraft:stick",
+                "minecraft:item_name": "{\"translate\":\"item.minecraft.stick\",\"extra\":[\" · Light\"]}"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

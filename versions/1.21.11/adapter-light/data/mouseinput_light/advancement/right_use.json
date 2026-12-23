@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "right": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "#mouseinput:input_items",
+          "predicates": {
+            "minecraft:custom_data": {
+              "mi": "mouseinput"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "mouseinput_light:input/use"
+  }
+}

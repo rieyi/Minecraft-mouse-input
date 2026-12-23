@@ -1,0 +1,26 @@
+[
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:can_break": {
+        "blocks": "#mouseinput_light:holdable"
+      },
+      "!minecraft:piercing_weapon": {}
+    }
+  },
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": {
+      "mi": "mouseinput",
+      "mi_mode": "hold",
+      "mi_pulse": 0
+    }
+  },
+  {
+    "function": "minecraft:set_enchantments",
+    "enchantments": {
+      "mouseinput_light:left_press": 0,
+      "mouseinput_light:left_hold": 1
+    }
+  }
+]

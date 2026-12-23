@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:max_stack_size": 1,
+        "minecraft:tool": {
+          "rules": [],
+          "default_mining_speed": 0.0,
+          "damage_per_block": 0,
+          "can_destroy_blocks_in_creative": false
+        },
+        "minecraft:consumable": {
+          "animation": "none",
+          "consume_seconds": 86400,
+          "sound": "minecraft:intentionally_empty",
+          "has_consume_particles": false
+        },
+        "minecraft:use_effects": {
+          "can_sprint": true,
+          "speed_multiplier": 1.0,
+          "interact_vibrations": false
+        },
+        "minecraft:attack_animation": {
+          "type": "none",
+          "duration": 0
+        },
+        "minecraft:interact_animation": {
+          "type": "none",
+          "duration": 0
+        },
+        "minecraft:attack_range": {
+          "max_reach": 0.0,
+          "max_creative_reach": 0.0,
+          "hitbox_margin": 0.0
+        },
+        "!minecraft:charged_projectiles": {},
+        "!minecraft:block_transformer": {},
+        "!minecraft:can_place_on": {},
+        "!minecraft:damage": {},
+        "!minecraft:max_damage": {}
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": "mouseinput_light:release"
+    }
+  ]
+}
