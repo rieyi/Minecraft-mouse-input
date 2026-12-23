@@ -6,10 +6,10 @@ Fill your hunger bar before testing a left hold in midair. Use Adventure mode an
 
 | Install | Download | Destination |
 | :--- | :--- | :--- |
-| Required | [Core](https://github.com/rieyi/mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Core-1.21.11.zip) | World `datapacks/` |
-| Choose one | [Light](https://github.com/rieyi/mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Adapter-Light-1.21.11.zip) or [Resin](https://github.com/rieyi/mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Adapter-Resin-1.21.11.zip) | World `datapacks/` |
-| Optional feedback | [Example](https://github.com/rieyi/mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Example-1.21.11.zip) | World `datapacks/` |
-| Match your adapter | [Light Resources](https://github.com/rieyi/mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Resources-Light-1.21.11.zip) (optional) or [Resin Resources](https://github.com/rieyi/mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Resources-Resin-1.21.11.zip) | Client `resourcepacks/` |
+| Required | [Core](https://github.com/rieyi/Minecraft-mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Core-1.21.11.zip) | World `datapacks/` |
+| Choose one | [Light](https://github.com/rieyi/Minecraft-mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Adapter-Light-1.21.11.zip) or [Resin](https://github.com/rieyi/Minecraft-mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Adapter-Resin-1.21.11.zip) | World `datapacks/` |
+| Optional feedback | [Example](https://github.com/rieyi/Minecraft-mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Example-1.21.11.zip) | World `datapacks/` |
+| Match your adapter | [Light Resources](https://github.com/rieyi/Minecraft-mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Resources-Light-1.21.11.zip) (optional) or [Resin Resources](https://github.com/rieyi/Minecraft-mouse-input/raw/refs/heads/main/versions/1.21.11/dist/MouseInput-Resources-Resin-1.21.11.zip) | Client `resourcepacks/` |
 
 Run `/reload`, then `/function mouseinput_light:give` for Light or `/function mouseinput_resin:give` for Resin. The samples are already configured.
 

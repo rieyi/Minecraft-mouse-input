@@ -2,37 +2,37 @@
   "core": {
     "file": "MouseInput-Core-1.21.4.zip",
     "files": 36,
-    "bytes": 9369,
-    "sha256": "bd28d65f0151e9604c4163a0d9a6e0a534dfc2aad62351753806765c24c5f1fa"
+    "bytes": 9379,
+    "sha256": "b6193305ca2c82b5cbbb264a293f4ac9914c2796bc4119c34e1b840bb837f39e"
   },
   "adapter_resin": {
     "file": "MouseInput-Adapter-Resin-1.21.4.zip",
     "files": 39,
-    "bytes": 13093,
-    "sha256": "e9494b96093a033fe2a7efed7fd25a701cbd734fea0590fba565b9f4e461d82e"
+    "bytes": 13103,
+    "sha256": "2ad5f1595cffdfc5b4931700daeca27bc16f3a6ac965635fca869ba38da48ed9"
   },
   "adapter_light": {
     "file": "MouseInput-Adapter-Light-1.21.4.zip",
     "files": 39,
-    "bytes": 13150,
-    "sha256": "28ba32445aea1b5c559f9bd0737126398443830a938f13dcdae664ddecd65029"
+    "bytes": 13160,
+    "sha256": "cc06f4bb63f67aef325b2cd2c0ec1f705ba075295af939dbd2101cd5d95a245a"
   },
   "resources_resin": {
     "file": "MouseInput-Resources-Resin-1.21.4.zip",
     "files": 5,
-    "bytes": 2224,
-    "sha256": "3a3cf5b34ac36992219fd850a7c43d3ed120eb1ac88271926bf1b1140d314b43"
+    "bytes": 2234,
+    "sha256": "ee638fa72eab5b6ec9a05fc9ce68811e724c97f8f6e5175fb9543c2ced72cdd0"
   },
   "resources_light": {
     "file": "MouseInput-Resources-Light-1.21.4.zip",
     "files": 3,
-    "bytes": 2550,
-    "sha256": "73067626ffa157323cd16b1b5f6eac563874c0de1572a5e2a6dd0d2328727219"
+    "bytes": 2560,
+    "sha256": "ba3c170dafbb774553a0b7c288aafeacb64252d67c4dc4804d9126c324a990c8"
   },
   "example": {
     "file": "MouseInput-Example-1.21.4.zip",
     "files": 16,
-    "bytes": 4898,
-    "sha256": "a3fbe7780f3cd7c30e64a1d7787314ecc4a25c36abab3d5e5bafe5472d1b0c1f"
+    "bytes": 4908,
+    "sha256": "19f0c7dbdd7927cec961a8be7912114e25bdd6d1e695b49ea44aafc7decff487"
   }
 }

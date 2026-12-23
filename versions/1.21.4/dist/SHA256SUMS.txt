@@ -1,6 +1,6 @@
-bd28d65f0151e9604c4163a0d9a6e0a534dfc2aad62351753806765c24c5f1fa  MouseInput-Core-1.21.4.zip
-e9494b96093a033fe2a7efed7fd25a701cbd734fea0590fba565b9f4e461d82e  MouseInput-Adapter-Resin-1.21.4.zip
-28ba32445aea1b5c559f9bd0737126398443830a938f13dcdae664ddecd65029  MouseInput-Adapter-Light-1.21.4.zip
-3a3cf5b34ac36992219fd850a7c43d3ed120eb1ac88271926bf1b1140d314b43  MouseInput-Resources-Resin-1.21.4.zip
-73067626ffa157323cd16b1b5f6eac563874c0de1572a5e2a6dd0d2328727219  MouseInput-Resources-Light-1.21.4.zip
-a3fbe7780f3cd7c30e64a1d7787314ecc4a25c36abab3d5e5bafe5472d1b0c1f  MouseInput-Example-1.21.4.zip
+b6193305ca2c82b5cbbb264a293f4ac9914c2796bc4119c34e1b840bb837f39e  MouseInput-Core-1.21.4.zip
+2ad5f1595cffdfc5b4931700daeca27bc16f3a6ac965635fca869ba38da48ed9  MouseInput-Adapter-Resin-1.21.4.zip
+cc06f4bb63f67aef325b2cd2c0ec1f705ba075295af939dbd2101cd5d95a245a  MouseInput-Adapter-Light-1.21.4.zip
+ee638fa72eab5b6ec9a05fc9ce68811e724c97f8f6e5175fb9543c2ced72cdd0  MouseInput-Resources-Resin-1.21.4.zip
+ba3c170dafbb774553a0b7c288aafeacb64252d67c4dc4804d9126c324a990c8  MouseInput-Resources-Light-1.21.4.zip
+19f0c7dbdd7927cec961a8be7912114e25bdd6d1e695b49ea44aafc7decff487  MouseInput-Example-1.21.4.zip
